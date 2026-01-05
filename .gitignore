@@ -1,0 +1,10 @@
+# Ignore everything
+*
+*/
+
+# Except the Palindrome Checker folder
+!Palindrome Checker/
+!Palindrome Checker/**
+
+# Don't ignore this file
+!.gitignore
